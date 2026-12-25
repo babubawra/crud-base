@@ -1,6 +1,6 @@
 function Table({ columns, data, renderActions }) {
     return (
-        <div className="w-full overflow-x-auto">
+        <div className="data-table-card w-full overflow-x-auto">
             <table className="w-full border-collapse text-left">
                 <thead className="bg-slate-800 text-white">
                     <tr>

@@ -134,3 +134,195 @@ button:hover {
 .submit-btn {
     background: #2563eb;
 }
+
+#root {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+}
+.website-layout {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.website-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #1e293b;
+    color: white;
+    padding: 20px 40px;
+}
+.website-header nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+.website-header nav a.active {
+    color: #60a5fa;
+    font-weight: 600;
+}
+.website-content {
+    flex: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+.website-footer {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+@media (max-width: 640px) {
+    .website-header {
+        padding: 16px;
+    }
+}
+
+.action-btn {
+    width: auto;
+    height: auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 8px 15px;
+    border-radius: 50px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+.action-view {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+.action-edit {
+    background: #fef3c7;
+    color: #b45309;
+}
+.action-delete {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+.action-view:hover {
+    background: #2563eb;
+    color: white;
+}
+.action-edit:hover {
+    background: #d97706;
+    color: white;
+}
+.action-delete:hover {
+    background: #dc2626;
+    color: white;
+}
+.add-user-btn {
+    border-radius: 50px;
+    background: #4f46e5;
+    padding: 11px 22px;
+}
+.table-container tbody tr {
+    transition: background 0.2s ease;
+}
+.table-container tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* 1. Main Container */
+.table-container {
+    width: 100%;
+    background: transparent;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+}
+
+/* 2. User Management Header */
+.table-header {
+    background: #ffffff;
+    padding: 18px 24px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+.table-header h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* 3. Separate Table Container */
+.data-table-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+.data-table-card table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: separate;
+    border-spacing: 0;
+    border: none;
+    border-radius: 0;
+}
+.data-table-card thead {
+    background: transparent;
+}
+
+/* 4. Rounded Table Heading */
+.data-table-card thead th {
+    background: #1e293b;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px;
+    border: none;
+    text-align: left;
+}
+.data-table-card thead th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+.data-table-card thead th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+/* 5. Table Records */
+.data-table-card tbody td {
+    padding: 16px;
+    font-size: 14px;
+    color: #334155;
+    border-bottom: 1px solid #e2e8f0;
+}
+.data-table-card tbody tr:last-child td {
+    border-bottom: none;
+}
+.data-table-card tbody tr:hover {
+    background: #f8fafc;
+}
+
+/* 6. Responsive Design */
+@media (max-width: 640px) {
+    .table-header {
+        padding: 14px;
+    }
+    .table-header h2 {
+        font-size: 18px;
+    }
+    .data-table-card {
+        padding: 8px;
+    }
+}
